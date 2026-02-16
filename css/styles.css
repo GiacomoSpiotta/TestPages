@@ -1,0 +1,28 @@
+h1 {
+  background-image: url("../img/pattern.jpeg");
+  background-repeat: repeat;
+  color: khaki;
+  font-size: 100px;
+  font-weight: bold;
+  text-align: center;
+  padding: 24px 0;
+  margin: 0 0 24px;
+  font-family: Helvetica;
+}
+
+h2.section-brushes { background-color: mediumspringgreen; }
+h2.section-frames  { background-color: lightcoral; }
+h2.section-paint   { background-color: skyblue; }
+
+h2 {
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  font-family: Helvetica;
+}
+
+strong {
+  font-family: Helvetica;
+  font-weight: bold;
+  color: blue;
+}
